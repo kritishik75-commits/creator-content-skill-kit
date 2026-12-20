@@ -8,7 +8,8 @@ Inspired by the Dec 2026 GitHub trend toward reusable agent skills — written f
 python3 planner.py --niche bhakti --days 7
 python3 planner.py --niche history --days 7
 python3 shorts_hook.py --topic "Hanuman Chalisa meaning"
-python3 -m unittest test_shorts_hook -v
+python3 skill_safety_check.py skills/shorts-hook/SKILL.md
+python3 -m unittest test_shorts_hook test_skill_safety_check -v
 ```
 
 ## What's inside
@@ -19,5 +20,8 @@ python3 -m unittest test_shorts_hook -v
 - `skills/shorts-hook/SKILL.md` — agent skill: honest first-3-seconds hooks (added 19 Dec 2026, following the SKILL.md format trending on GitHub)
 - `shorts_hook.py` — generates and scores 5 hook angles, rejects overpromises
 - `test_shorts_hook.py` — unit tests
+- `skills/skill-safety-check/SKILL.md` — agent skill: check a third-party skill before installing (added 20 Dec 2026, following the security-audit skill trend)
+- `skill_safety_check.py` — flags secret requests, pipe-to-shell installs, destructive commands and income promises in a skill file
+- `test_skill_safety_check.py` — unit tests
 
 MIT-style: free to use with attribution. Demo/sample work, no income or virality guarantee.
