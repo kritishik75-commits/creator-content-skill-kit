@@ -9,7 +9,8 @@ python3 planner.py --niche bhakti --days 7
 python3 planner.py --niche history --days 7
 python3 shorts_hook.py --topic "Hanuman Chalisa meaning"
 python3 skill_safety_check.py skills/shorts-hook/SKILL.md
-python3 -m unittest test_shorts_hook test_skill_safety_check -v
+python3 video_breakdown.py notes.txt --topic "my video" --total 30
+python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown -v
 ```
 
 ## What's inside
@@ -23,5 +24,9 @@ python3 -m unittest test_shorts_hook test_skill_safety_check -v
 - `skills/skill-safety-check/SKILL.md` — agent skill: check a third-party skill before installing (added 20 Dec 2026, following the security-audit skill trend)
 - `skill_safety_check.py` — flags secret requests, pipe-to-shell installs, destructive commands and income promises in a skill file
 - `test_skill_safety_check.py` — unit tests
+
+- `skills/reference-video-breakdown/SKILL.md` — agent skill: study a reference video's pacing from your own notes, plan an original remake (added 21 Dec 2026, following the video-breakdown skill trend)
+- `video_breakdown.py` — pacing report + original shot list from timestamped notes; downloads/copies nothing
+- `test_video_breakdown.py` — unit tests
 
 MIT-style: free to use with attribution. Demo/sample work, no income or virality guarantee.
