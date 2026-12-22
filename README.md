@@ -10,7 +10,8 @@ python3 planner.py --niche history --days 7
 python3 shorts_hook.py --topic "Hanuman Chalisa meaning"
 python3 skill_safety_check.py skills/shorts-hook/SKILL.md
 python3 video_breakdown.py notes.txt --topic "my video" --total 30
-python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown -v
+python3 caption_check.py captions.srt
+python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check -v
 ```
 
 ## What's inside
@@ -28,5 +29,8 @@ python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdow
 - `skills/reference-video-breakdown/SKILL.md` — agent skill: study a reference video's pacing from your own notes, plan an original remake (added 21 Dec 2026, following the video-breakdown skill trend)
 - `video_breakdown.py` — pacing report + original shot list from timestamped notes; downloads/copies nothing
 - `test_video_breakdown.py` — unit tests
+- `skills/caption-readability/SKILL.md` — agent skill: check your own captions are readable before upload (added 22 Dec 2026)
+- `caption_check.py` — flags fast, over-long, flashing, overlapping or ALL-CAPS cues in an .srt file
+- `test_caption_check.py` — unit tests
 
 MIT-style: free to use with attribution. Demo/sample work, no income or virality guarantee.
