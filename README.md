@@ -11,7 +11,8 @@ python3 shorts_hook.py --topic "Hanuman Chalisa meaning"
 python3 skill_safety_check.py skills/shorts-hook/SKILL.md
 python3 video_breakdown.py notes.txt --topic "my video" --total 30
 python3 caption_check.py captions.srt
-python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check -v
+python3 scene_planner.py script.txt
+python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner -v
 ```
 
 ## What's inside
@@ -32,5 +33,8 @@ python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdow
 - `skills/caption-readability/SKILL.md` — agent skill: check your own captions are readable before upload (added 22 Dec 2026)
 - `caption_check.py` — flags fast, over-long, flashing, overlapping or ALL-CAPS cues in an .srt file
 - `test_caption_check.py` — unit tests
+- `skills/script-scene-planner/SKILL.md` — agent skill: turn your own script into timed scenes (added 23 Dec 2026, following the explainer-video skill trend)
+- `scene_planner.py` — scene timing from word count, visual rotation, too-long warnings
+- `test_scene_planner.py` — unit tests
 
 MIT-style: free to use with attribution. Demo/sample work, no income or virality guarantee.
