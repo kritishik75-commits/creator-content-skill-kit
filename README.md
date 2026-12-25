@@ -13,7 +13,8 @@ python3 video_breakdown.py notes.txt --topic "my video" --total 30
 python3 caption_check.py captions.srt
 python3 scene_planner.py script.txt
 python3 title_thumbnail_check.py --title "How radar changed 1940" --thumb "INVISIBLE SHIELD"
-python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner test_title_thumbnail_check -v
+python3 chapter_timestamps.py outline.txt
+python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner test_title_thumbnail_check test_chapter_timestamps -v
 ```
 
 ## What's inside
@@ -40,5 +41,9 @@ python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdow
 - `skills/title-thumbnail-pair/SKILL.md` — agent skill: title + thumbnail text as one readable pair, no repetition (added 24 Dec 2026, following the content-skills trend)
 - `title_thumbnail_check.py` — length, overlap, shouting and overpromise check with a 0-100 score
 - `test_title_thumbnail_check.py` — unit tests
+
+- `skills/chapter-timestamps/SKILL.md` — agent skill: turn your own outline into a valid YouTube chapter list (added 25 Dec 2026)
+- `chapter_timestamps.py` — builds 00:00-first chapters, flags under-10s sections and too-few chapters
+- `test_chapter_timestamps.py` — unit tests
 
 MIT-style: free to use with attribution. Demo/sample work, no income or virality guarantee.
