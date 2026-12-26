@@ -14,7 +14,8 @@ python3 caption_check.py captions.srt
 python3 scene_planner.py script.txt
 python3 title_thumbnail_check.py --title "How radar changed 1940" --thumb "INVISIBLE SHIELD"
 python3 chapter_timestamps.py outline.txt
-python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner test_title_thumbnail_check test_chapter_timestamps -v
+python3 hashtag_check.py "#history #radar #worldwar2"
+python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner test_title_thumbnail_check test_chapter_timestamps test_hashtag_check -v
 ```
 
 ## What's inside
@@ -45,5 +46,9 @@ python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdow
 - `skills/chapter-timestamps/SKILL.md` — agent skill: turn your own outline into a valid YouTube chapter list (added 25 Dec 2026)
 - `chapter_timestamps.py` — builds 00:00-first chapters, flags under-10s sections and too-few chapters
 - `test_chapter_timestamps.py` — unit tests
+
+- `skills/hashtag-check/SKILL.md` — agent skill: check your own hashtags before posting (added 26 Dec 2026)
+- `hashtag_check.py` — flags over-15, duplicate, generic-spam, broken or numbers-only hashtags
+- `test_hashtag_check.py` — unit tests
 
 MIT-style: free to use with attribution. Demo/sample work, no income or virality guarantee.
