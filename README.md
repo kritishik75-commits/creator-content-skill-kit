@@ -15,7 +15,8 @@ python3 scene_planner.py script.txt
 python3 title_thumbnail_check.py --title "How radar changed 1940" --thumb "INVISIBLE SHIELD"
 python3 chapter_timestamps.py outline.txt
 python3 hashtag_check.py "#history #radar #worldwar2"
-python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner test_title_thumbnail_check test_chapter_timestamps test_hashtag_check -v
+python3 description_check.py --file description.txt
+python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner test_title_thumbnail_check test_chapter_timestamps test_hashtag_check test_description_check -v
 ```
 
 ## What's inside
@@ -50,5 +51,9 @@ python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdow
 - `skills/hashtag-check/SKILL.md` — agent skill: check your own hashtags before posting (added 26 Dec 2026)
 - `hashtag_check.py` — flags over-15, duplicate, generic-spam, broken or numbers-only hashtags
 - `test_hashtag_check.py` — unit tests
+
+- `skills/description-check/SKILL.md` — agent skill: check your own video description before upload (added 27 Dec 2026)
+- `description_check.py` — flags link-first openings, walls of text, hashtag stuffing, repeated links and overpromises
+- `test_description_check.py` — unit tests
 
 MIT-style: free to use with attribution. Demo/sample work, no income or virality guarantee.
