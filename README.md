@@ -16,7 +16,8 @@ python3 title_thumbnail_check.py --title "How radar changed 1940" --thumb "INVIS
 python3 chapter_timestamps.py outline.txt
 python3 hashtag_check.py "#history #radar #worldwar2"
 python3 description_check.py --file description.txt
-python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner test_title_thumbnail_check test_chapter_timestamps test_hashtag_check test_description_check -v
+python3 pinned_comment_check.py "Which topic next - history or science?"
+python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner test_title_thumbnail_check test_chapter_timestamps test_hashtag_check test_description_check test_pinned_comment_check -v
 ```
 
 ## What's inside
@@ -55,5 +56,9 @@ python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdow
 - `skills/description-check/SKILL.md` — agent skill: check your own video description before upload (added 27 Dec 2026)
 - `description_check.py` — flags link-first openings, walls of text, hashtag stuffing, repeated links and overpromises
 - `test_description_check.py` — unit tests
+
+- `skills/pinned-comment-check/SKILL.md` — agent skill: one clear question, no spam signals (added 28 Dec 2026, following the agent-skills trend)
+- `pinned_comment_check.py` — scores a pinned-comment draft 0-100
+- `test_pinned_comment_check.py` — unit tests
 
 MIT-style: free to use with attribution. Demo/sample work, no income or virality guarantee.
