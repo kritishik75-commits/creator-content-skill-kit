@@ -17,7 +17,8 @@ python3 chapter_timestamps.py outline.txt
 python3 hashtag_check.py "#history #radar #worldwar2"
 python3 description_check.py --file description.txt
 python3 pinned_comment_check.py "Which topic next - history or science?"
-python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner test_title_thumbnail_check test_chapter_timestamps test_hashtag_check test_description_check test_pinned_comment_check -v
+python3 community_post_check.py "New video tomorrow - which topic next, ships or radar? Vote below!"
+python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdown test_caption_check test_scene_planner test_title_thumbnail_check test_chapter_timestamps test_hashtag_check test_description_check test_pinned_comment_check test_community_post_check -v
 ```
 
 ## What's inside
@@ -60,5 +61,9 @@ python3 -m unittest test_shorts_hook test_skill_safety_check test_video_breakdow
 - `skills/pinned-comment-check/SKILL.md` — agent skill: one clear question, no spam signals (added 28 Dec 2026, following the agent-skills trend)
 - `pinned_comment_check.py` — scores a pinned-comment draft 0-100
 - `test_pinned_comment_check.py` — unit tests
+
+- `skills/community-post-check/SKILL.md` — agent skill: community post with a short hook and one call to action (added 29 Dec 2026, following the agent-skills trend)
+- `community_post_check.py` — flags link-first posts, missing call to action, hashtag stuffing and overpromises
+- `test_community_post_check.py` — unit tests
 
 MIT-style: free to use with attribution. Demo/sample work, no income or virality guarantee.
